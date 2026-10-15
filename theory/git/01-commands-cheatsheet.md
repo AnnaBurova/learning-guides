@@ -204,6 +204,7 @@ git tag -a v1.0.0 332902e -m "[v1.0.0] First release"  # Create annotated tag on
 
 # Delete tags
 git tag -d v1.0.0                                      # Delete local tag
+git push --delete origin v1.0.0                        # Delete remote tag
 ```
 
 ```sh
